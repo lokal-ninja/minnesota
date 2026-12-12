@@ -1,6 +1,6 @@
 ---
 title: Maple Lake
 url: /maple-lake/
-latitude: 45.231
+latitude: 45.229
 longitude: -94.002
 ---
